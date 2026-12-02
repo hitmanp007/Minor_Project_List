@@ -1,0 +1,426 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f8fc;
+    color: #182033;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background: white;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #635bdb;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #5c6475;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #635bdb;
+}
+
+.nav-btn {
+    text-decoration: none;
+    background: #635bdb;
+    color: white;
+    padding: 11px 19px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #4941b8;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 50px;
+}
+
+.tag {
+    display: inline-block;
+    color: #635bdb;
+    background: #eeedff;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #635bdb;
+}
+
+.hero-description {
+    max-width: 520px;
+    margin: 20px auto;
+    color: #7b8393;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.billing-note {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    color: #626b7c;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================
+   PRICING SECTION
+========================= */
+
+.pricing-section {
+    padding: 30px 8% 90px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+    align-items: stretch;
+}
+
+/* =========================
+   PRICING CARD
+========================= */
+
+.pricing-card {
+    background: white;
+    padding: 32px 27px;
+    border: 1px solid #e8eaf1;
+    border-radius: 15px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px #252d4812;
+}
+
+.plan-icon {
+    width: 48px;
+    height: 48px;
+    background: #f0efff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.pricing-card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.plan-description {
+    color: #858c9b;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+/* =========================
+   PRICE
+========================= */
+
+.price {
+    display: flex;
+    align-items: baseline;
+    margin-top: 25px;
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.amount {
+    font-size: 43px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.duration {
+    font-size: 13px;
+    color: #858c9b;
+    margin-left: 5px;
+}
+
+.billing-text {
+    color: #9299a7;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.plan-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.secondary-btn {
+    background: #f0efff;
+    color: #635bdb;
+}
+
+.secondary-btn:hover {
+    background: #e0deff;
+}
+
+.primary-btn {
+    background: #635bdb;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #4941b8;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   DIVIDER & FEATURES
+========================= */
+
+.divider {
+    height: 1px;
+    background: #edf0f5;
+    margin: 28px 0;
+}
+
+.pricing-card h3 {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.features {
+    list-style: none;
+}
+
+.features li {
+    font-size: 13px;
+    color: #555e70;
+    margin-bottom: 17px;
+}
+
+.features li::first-letter {
+    color: #27ad78;
+}
+
+.features .disabled {
+    color: #b0b5bf;
+}
+
+/* =========================
+   POPULAR CARD
+========================= */
+
+.popular {
+    border: 2px solid #635bdb;
+    box-shadow: 0 12px 35px #635bdb15;
+}
+
+.popular-label {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #635bdb;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* =========================
+   EXTRA FEATURES
+========================= */
+
+.extra-features {
+    background: white;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.extra-features h2 {
+    font-size: 29px;
+    margin-bottom: 40px;
+}
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.benefits span {
+    font-size: 30px;
+}
+
+.benefits h3 {
+    font-size: 16px;
+    margin: 15px 0 8px;
+}
+
+.benefits p {
+    color: #858c9b;
+    font-size: 13px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    background: #182033;
+    color: white;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aeb5c3;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 11px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 950px) {
+    .pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .popular {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .billing-note {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .pricing-section {
+        padding: 30px 6% 65px;
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
