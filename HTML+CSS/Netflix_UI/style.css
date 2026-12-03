@@ -1,0 +1,390 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #101010;
+    color: #ffffff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #101010;
+    position: relative;
+    z-index: 10;
+}
+
+.logo,
+.footer-logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: #ffffff;
+}
+
+.logo span,
+.footer-logo span {
+    color: #e50914;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #e50914;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.search-icon {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.profile {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    background: #e50914;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    height: 570px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(to right, #101010 5%, transparent 90%),
+        linear-gradient(to top, #101010 2%, transparent 55%),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1800")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 580px;
+    padding-left: 8%;
+    padding-bottom: 35px;
+}
+
+.featured-label {
+    color: #e50914;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 75px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -3px;
+    margin-bottom: 22px;
+}
+
+.movie-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #dddddd;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.match {
+    color: #46d369;
+    font-weight: 700;
+}
+
+.age {
+    border: 1px solid #777;
+    padding: 3px 7px;
+}
+
+.hero-description {
+    max-width: 460px;
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.play-btn {
+    background: white;
+    color: black;
+}
+
+.play-btn:hover {
+    background: #cccccc;
+}
+
+.info-btn {
+    background: #555555b8;
+    color: white;
+}
+
+.info-btn:hover {
+    background: #777777;
+}
+
+/* =========================
+   CONTENT SECTIONS
+========================= */
+
+.content {
+    padding: 10px 7% 70px;
+}
+
+.movie-section {
+    margin-bottom: 48px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.section-heading a {
+    text-decoration: none;
+    color: #e50914;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================
+   MOVIE ROW
+========================= */
+
+.movie-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.movie-card {
+    background: #1c1c1c;
+    border-radius: 7px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px #00000080;
+    z-index: 2;
+}
+
+.movie-card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 13px;
+}
+
+.card-info h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.card-info p {
+    color: #999999;
+    font-size: 11px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 1px solid #252525;
+}
+
+.footer-logo {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #999999;
+    font-size: 12px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 11px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 950px) {
+
+    .movie-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hero {
+        height: 520px;
+    }
+
+    .navbar {
+        padding: 0 5%;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+        min-height: 70px;
+        flex-wrap: wrap;
+        padding: 17px 5%;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        height: 500px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 0 6%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .content {
+        padding: 10px 5% 50px;
+    }
+
+    .movie-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .movie-card img {
+        height: 160px;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .movie-meta {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .hero-buttons a {
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+
+    .movie-row {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-card img {
+        height: 210px;
+    }
+}
