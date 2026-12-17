@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody - Music Player</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-headphones"></i>
+                <h2>Melody<span>.</span></h2>
+            </div>
+
+            <div class="menu">
+                <p class="menu-title">MENU</p>
+
+                <a href="#" class="active">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-compass"></i>
+                    Discover
+                </a>
+            </div>
+
+            <div class="menu library">
+                <p class="menu-title">YOUR LIBRARY</p>
+
+                <a href="#">
+                    <i class="fa-solid fa-heart"></i>
+                    Liked Songs
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    Recently Played
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-compact-disc"></i>
+                    Albums
+                </a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="premium-card">
+                    <i class="fa-solid fa-crown"></i>
+                    <h3>Go Premium</h3>
+                    <p>Enjoy unlimited music without interruptions.</p>
+                    <button>Upgrade Now</button>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Navbar -->
+            <header class="topbar">
+
+                <div class="navigation">
+                    <button><i class="fa-solid fa-chevron-left"></i></button>
+                    <button><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search songs, artists...">
+                </div>
+
+                <div class="profile">
+                    <i class="fa-regular fa-bell"></i>
+                    <img src="https://i.pravatar.cc/100?img=12" alt="User profile">
+                </div>
+
+            </header>
+
+
+            <!-- Welcome Section -->
+            <section class="welcome">
+                <div>
+                    <p class="greeting">GOOD EVENING</p>
+                    <h1>Feel the music<span>.</span></h1>
+                    <p class="subtitle">
+                        Discover your next favourite song.
+                    </p>
+                </div>
+
+                <div class="welcome-icon">
+                    <i class="fa-solid fa-music"></i>
+                </div>
+            </section>
+
+
+            <!-- Featured Playlist -->
+            <section class="featured">
+
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700" alt="Featured playlist">
+                </div>
+
+                <div class="featured-info">
+                    <p class="featured-label">FEATURED PLAYLIST</p>
+                    <h2>Midnight<br>Vibes</h2>
+                    <p>Relax, unwind and let the music take you somewhere beautiful.</p>
+
+                    <div class="featured-buttons">
+                        <button class="play-btn">
+                            <i class="fa-solid fa-play"></i> Play Now
+                        </button>
+
+                        <button class="follow-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Recently Played -->
+            <section class="section">
+
+                <div class="section-heading">
+                    <h2>Recently Played</h2>
+                    <a href="#">See All</a>
+                </div>
+
+                <div class="song-grid">
+
+                    <div class="song-card">
+                        <div class="cover">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500" alt="Night Drive cover">
+                            <button><i class="fa-solid fa-play"></i></button>
+                        </div>
+                        <h3>Night Drive</h3>
+                        <p>Electronic Dreams</p>
+                    </div>
+
+                    <div class="song-card">
+                        <div class="cover">
+                            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=500" alt="Lost in Space cover">
+                            <button><i class="fa-solid fa-play"></i></button>
+                        </div>
+                        <h3>Lost in Space</h3>
+                        <p>Cosmic Waves</p>
+                    </div>
+
+                    <div class="song-card">
+                        <div class="cover">
+                            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500" alt="Afterglow cover">
+                            <button><i class="fa-solid fa-play"></i></button>
+                        </div>
+                        <h3>Afterglow</h3>
+                        <p>Dreamy Nights</p>
+                    </div>
+
+                    <div class="song-card">
+                        <div class="cover">
+                            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="Golden Hour cover">
+                            <button><i class="fa-solid fa-play"></i></button>
+                        </div>
+                        <h3>Golden Hour</h3>
+                        <p>Sunset Stories</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Popular Artists -->
+            <section class="section artists-section">
+
+                <div class="section-heading">
+                    <h2>Popular Artists</h2>
+                    <a href="#">See All</a>
+                </div>
+
+                <div class="artist-grid">
+
+                    <div class="artist">
+                        <img src="https://i.pravatar.cc/200?img=47" alt="Artist Alex">
+                        <h3>Alex Morgan</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist">
+                        <img src="https://i.pravatar.cc/200?img=44" alt="Artist Sophia">
+                        <h3>Sophia Lee</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist">
+                        <img src="https://i.pravatar.cc/200?img=11" alt="Artist Daniel">
+                        <h3>Daniel Smith</h3>
+                        <p>Artist</p>
+                    </div>
+
+                    <div class="artist">
+                        <img src="https://i.pravatar.cc/200?img=49" alt="Artist Emma">
+                        <h3>Emma Wilson</h3>
+                        <p>Artist</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Bottom Music Player -->
+    <footer class="music-player">
+
+        <div class="current-song">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200" alt="Current song">
+
+            <div class="current-song-info">
+                <h4>Night Drive</h4>
+                <p>Electronic Dreams</p>
+            </div>
+
+            <i class="fa-regular fa-heart like-icon"></i>
+        </div>
+
+
+        <div class="player-controls">
+
+            <div class="control-buttons">
+                <button><i class="fa-solid fa-shuffle"></i></button>
+                <button><i class="fa-solid fa-backward-step"></i></button>
+                <button class="main-play"><i class="fa-solid fa-play"></i></button>
+                <button><i class="fa-solid fa-forward-step"></i></button>
+                <button><i class="fa-solid fa-repeat"></i></button>
+            </div>
+
+            <div class="progress-area">
+                <span>1:24</span>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+                <span>3:45</span>
+            </div>
+
+        </div>
+
+
+        <div class="extra-controls">
+            <i class="fa-solid fa-list"></i>
+            <i class="fa-solid fa-volume-high"></i>
+
+            <div class="volume-bar">
+                <div></div>
+            </div>
+
+            <i class="fa-solid fa-expand"></i>
+        </div>
+
+    </footer>
+
+</body>
+</html>
